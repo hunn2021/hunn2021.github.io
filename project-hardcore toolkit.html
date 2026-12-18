@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hardcore Toolkit</title>
+    <style>
+        :root {
+            --bg-color: #fcfcfc;
+            --text-main: #1a1a1a;
+            --text-muted: #666666;
+            --border-color: #e5e5e5;
+            --accent-color: #d97757;
+            --hover-bg: #f5f5f5;
+            --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            font-family: var(--font-sans);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 64px 24px;
+        }
+
+        header {
+            margin-bottom: 64px;
+        }
+
+        h1 {
+            font-size: 2rem;
+            font-weight: 500;
+            letter-spacing: -0.02em;
+            margin-bottom: 8px;
+        }
+
+        header p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .category {
+            margin-bottom: 48px;
+        }
+
+        .category-title {
+            font-size: 1.1rem;
+            font-weight: 500;
+            color: var(--text-main);
+            padding-bottom: 12px;
+            border-bottom: 1px solid var(--border-color);
+            margin-bottom: 24px;
+        }
+
+        .tool-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 16px;
+        }
+
+        .tool-card {
+            padding: 16px;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            background: #ffffff;
+            transition: all 0.2s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .tool-card:hover {
+            border-color: #d0d0d0;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+        }
+
+        .tool-name {
+            font-size: 1rem;
+            font-weight: 500;
+            margin-bottom: 4px;
+            flex-shrink: 0; 
+        }
+
+        .tool-desc {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-bottom: 16px;
+            flex-grow: 1; 
+        }
+
+        .tool-link {
+            display: inline-flex;
+            align-items: center;
+            font-size: 0.85rem;
+            color: var(--accent-color);
+            text-decoration: none;
+            margin-top: auto; 
+            flex-shrink: 0;
+            align-self: flex-start; 
+        }
+
+        .tool-link:hover {
+            text-decoration: underline;
+        }
+
+        .tool-link svg {
+            width: 12px;
+            height: 12px;
+            margin-left: 4px;
+            fill: currentColor;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 32px 16px;
+            }
+            h1 {
+                font-size: 1.5rem;
+            }
+            .tool-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Hardcore Toolkit</h1>
+        <p>System Maintenance & Hardware Diagnostics</p>
+    </header>
+
+<div class="category">
+        <div class="category-title">System Maintenance / 系统维护与急救</div>
+        <div class="tool-grid">
+            
+            <div class="tool-card">
+                <div class="tool-name">FirPE</div>
+                <div class="tool-desc">纯净的 Windows PE 维护系统，内置双内核。用于系统崩溃救援、重装及底层分区操作。</div>
+                <a href="https://firpe.cn/" target="_blank" class="tool-link">firpe.cn <svg viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg></a>
+            </div>
+
+            <div class="tool-card">
+                <div class="tool-name">Geek Uninstaller</div>
+                <div class="tool-desc">极简的软件卸载工具。卸载后自动深度扫描并清理注册表残留与残余文件。付费版增加开机自启动项管理等功能。</div>
+                <a href="https://geekuninstaller.com/" target="_blank" class="tool-link">geekuninstaller.com <svg viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg></a>
+            </div>
+
+            <div class="tool-card">
+                <div class="tool-name">Optimizer</div>
+                <div class="tool-desc">基于 .NET 开发，支持关闭不必要的服务、停止自动更新、卸载 UWP 应用、清理垃圾与浏览器配置。附带各项检测及文件句柄解锁等实用功能。</div>
+                <a href="https://github.com/hellzerg/optimizer/" target="_blank" class="tool-link">github.com/hellzerg <svg viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg></a>
+            </div>
+
+            <div class="tool-card">
+                <div class="tool-name">NanaZip</div>
+                <div class="tool-desc">基于 7-Zip 核心，保留了强大的压缩率与格式支持。主要改进在于完全适配 Win11 的右键菜单与现代 UI，支持深色模式与正确的 DPI 缩放。</div>
+                <a href="https://github.com/M2Team/NanaZip" target="_blank" class="tool-link">github.com/M2Team <svg viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg></a>
+            </div>
+
+            <div class="tool-card">
+                <div class="tool-name">Everything</div>
+                <div class="tool-desc">基于 NTFS 主文件表（$MFT）的本地文件搜索引擎。毫秒级响应，替代 Windows 原生搜索。</div>
+                <a href="https://www.voidtools.com/" target="_blank" class="tool-link">voidtools.com <svg viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg></a>
+            </div>
+
+            <div class="tool-card">
+                <div class="tool-name">RAMMap</div>
+                <div class="tool-desc">微软官方出品的物理内存使用分析工具。可深度清理 Standby List（备用内存），解决内存占用假象。</div>
+                <a href="https://learn.microsoft.com/en-us/sysinternals/downloads/rammap/" target="_blank" class="tool-link">microsoft.com <svg viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg></a>
+            </div>
+
+            <div class="tool-card">
+                <div class="tool-name">图拉丁吧工具箱</div>
+                <div class="tool-desc">将数十款常用检测工具打包在一个界面内，按硬件类型分类导航。核心优势是免安装、不写注册表，解压即用。</div>
+                <a href="https://www.tbtool.cn/" target="_blank" class="tool-link">tbtool.cn <svg viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg></a>
+            </div>
+
+            <div class="tool-card">
+                <div class="tool-name">360 急救箱</div>
+                <div class="tool-desc">针对常规杀软被屏蔽或系统已崩溃的场景。支持查杀驱动型、MBR型等底层顽固木马，并能修复被恶意篡改的系统文件与网络配置。</div>
+                <a href="https://weishi.360.cn/jijiuxiang/" target="_blank" class="tool-link">360.cn <svg viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg></a>
+            </div>
+
+            <div class="tool-card">
+                <div class="tool-name">卡巴斯基</div>
+                <div class="tool-desc">核心优势在于底层引擎的检测能力，免费版同样继承了其核心的文件、网页与邮件反病毒技术。</div>
+                <a href="https://www.kaspersky.com.cn/" target="_blank" class="tool-link">kaspersky.com <svg viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg></a>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="category">
+        <div class="category-title">Hardware Diagnostics / 硬件检测与监控</div>
+        <div class="tool-grid">
+
+            <div class="tool-card">
+                <div class="tool-name">CPU-Z </div>
+                <div class="tool-desc">通过直接读取 CPU 的 CPUID 指令与主板南桥的 SMBus 总线，获取最真实的硬件规格。主要用于查验CPU、主板、内存等硬件以及CPU跑分。</div>
+                <a href="https://www.cpuid.com/softwares/cpu-z.html" target="_blank" class="tool-link">cpuid.com <svg viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg></a>
+            </div>
+
+            <div class="tool-card">
+                <div class="tool-name">GPU-Z </div>
+                <div class="tool-desc">底层读取显卡 BIOS 与传感器数据。核心功能用于鉴别矿卡与假卡（可检测假显卡的伪造 BIOS），查看显卡重要信息。</div>
+                <a href="https://www.techpowerup.com/gpuz/" target="_blank" class="tool-link">cpuid.com <svg viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg></a>
+            </div>
+
+            <div class="tool-card">
+                <div class="tool-name">CrystalDiskInfo (CDI)</div>
+                <div class="tool-desc">硬盘 S.M.A.R.T. 状态监控工具。核心关注 0E（媒体错误）与 03（备用块），判断 SSD 真实健康状况。</div>
+                <a href="https://crystalmark.info/en/software/crystaldiskinfo/" target="_blank" class="tool-link">crystalmark.info <svg viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg></a>
+            </div>
+
+            <div class="tool-card">
+                <div class="tool-name">CrystalDiskMark</div>
+                <div class="tool-desc">硬盘读写性能测试。测试顺序读写（SLC 缓存速度）与 4K 随机读写（决定系统响应速度）。</div>
+                <a href="https://crystalmark.info/en/software/crystaldiskmark/" target="_blank" class="tool-link">crystalmark.info <svg viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg></a>
+            </div>
+
+            <div class="tool-card">
+                <div class="tool-name">DiskGenius</div>
+                <div class="tool-desc">硬核级磁盘管理与数据恢复工具。支持分区表重建、坏道检测（仅限机械盘）、扇区级数据恢复。</div>
+                <a href="https://www.diskgenius.cn/" target="_blank" class="tool-link">diskgenius.cn <svg viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg></a>
+            </div>
+
+            <div class="tool-card">
+                <div class="tool-name">HD Tune</div>
+                <div class="tool-desc">经典的硬盘底层健康检测与性能测试工具。核心功能包括基准测试、错误扫描与健康状态。只适合检测机械硬盘的物理坏道，不要扫固态硬盘。</div>
+                <a href="https://www.diskgenius.cn/" target="_blank" class="tool-link">diskgenius.cn <svg viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg></a>
+            </div>
+
+            <div class="tool-card">
+                <div class="tool-name">HWiNFO64</div>
+                <div class="tool-desc">最详尽的系统信息与传感器监控工具。实时读取温度、功耗、电压、风扇转速等底层数据。</div>
+                <a href="https://www.hwinfo.com/" target="_blank" class="tool-link">hwinfo.com <svg viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg></a>
+            </div>
+
+            <div class="tool-card">
+                <div class="tool-name">AIDA64</div>
+                <div class="tool-desc">硬件检测引擎包含超过 25 万条设备标识，无需拆机即可读取深层参数。其核心优势在于传感器监控与压力测试。家庭用户选 Extreme 版即可。</div>
+                <a href="https://www.aida64.com/downloads/" target="_blank" class="tool-link">aida64.com <svg viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg></a>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="category">
+        <div class="category-title">Gaming & Graphics / 游戏与图形性能</div>
+        <div class="tool-grid">
+
+            <div class="tool-card">
+                <div class="tool-name">RivaTuner (RTSS)</div>
+                <div class="tool-desc">底层图形 API（DirectX/Vulkan）注入工具。用于精确锁帧（限幅）、帧生成时间监控与 OSD 显示。</div>
+                <a href="https://www.guru3d.com/download/rtss-rivatuner-statistics-server-download/" target="_blank" class="tool-link">guru3d.com <svg viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg></a>
+            </div>
+
+            <div class="tool-card">
+                <div class="tool-name">Magpie</div>
+                <div class="tool-desc">基于窗口捕获的开源画质提升工具。内置 FSR、Anime4K、DLSS 等算法，适用于无原生超分支持的游戏。</div>
+                <a href="https://github.com/Blinue/Magpie/" target="_blank" class="tool-link">github.com/Blinue <svg viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg></a>
+            </div>
+
+            <div class="tool-card">
+                <div class="tool-name">Lossless Scaling (小黄鸭)</div>
+                <div class="tool-desc">通过后处理方式为窗口化游戏提供超分辨率与帧生成。支持双显卡分工，用于老卡续命、模拟器优化及锁帧游戏突破限制。需在Steam付费29￥购买。</div>
+                <a href="https://store.steampowered.com/app/993090/" target="_blank" class="tool-link">store.steampowered.com <svg viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg></a>
+            </div>
+
+            <div class="tool-card">
+                <div class="tool-name">DDU (Display Driver Uninstaller)</div>
+                <div class="tool-desc">显卡驱动彻底卸载工具。在安全模式下运行，清理注册表与残留文件，解决驱动冲突导致的蓝屏或掉帧。</div>
+                <a href="https://www.wagnardsoft.com/display-driver-uninstaller-DDU-" target="_blank" class="tool-link">wagnardsoft.com <svg viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg></a>
+            </div>
+
+            <div class="tool-card">
+                <div class="tool-name">FurMark</div>
+                <div class="tool-desc">OpenGL 极限压力测试工具（烤机）。用于测试显卡散热上限与电源供电稳定性，能瞬间拉满核心功耗。</div>
+                <a href="https://geeks3d.com/furmark/" target="_blank" class="tool-link">geeks3d.com <svg viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg></a>
+            </div>
+
+            <div class="tool-card">
+                <div class="tool-name">3DMark</div>
+                <div class="tool-desc">通过运行标准化的图形压力测试场景来量化硬件性能，成绩被全球媒体与玩家广泛用于横向对比。免费版仅包含基础测试。</div>
+                <a href="https://benchmarks.ul.com/zh-hans/3dmark/download/" target="_blank" class="tool-link">benchmarks.ul.com <svg viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg></a>
+            </div>
+
+            <div class="tool-card">
+                <div class="tool-name">Cinebench</div>
+                <div class="tool-desc">基于 Cinema 4D 的 Redshift 渲染引擎，通过渲染真实 3D 场景来量化硬件性能。核心测试分单核与多核。</div>
+                <a href="https://www.maxon.net/zh/downloads/cinebench-downloads/" target="_blank" class="tool-link">maxon.net <svg viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg></a>
+            </div>
+
+            <div class="tool-card">
+                <div class="tool-name">MSI Afterburner</div>
+                <div class="tool-desc">微星出品的兼容全品牌显卡，提供核心/显存频率、电压、功耗上限与风扇曲线的底层调节，内置 OC Scanner 一键自动超频。</div>
+                <a href="https://www.msi.com/Landing/afterburner" target="_blank" class="tool-link">msi.com <svg viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg></a>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
